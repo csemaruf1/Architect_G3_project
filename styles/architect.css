@@ -1,0 +1,268 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+.work-sans-font {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* sheyard style */
+.display-flex{
+    display: flex;
+}
+.btn-primary{
+    background-color: #FF900E;
+    color: 20px;
+    font-weight: 600;
+    font-size: 20px;
+    padding: 20px 25px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* header styles */
+.brand-name{
+    color: #131313;
+    font-weight: 700;
+    font-size: 3rem;
+}
+.bg-light{
+    background-color: rgba(255, 144, 14, 0.1);
+}
+
+nav{
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-item{
+    list-style: none;
+    margin-right: 30px;
+}
+.nav-link{
+    text-decoration: none;
+    font-size: 18px;
+    color: #424242;
+}
+
+.navber , .banner{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+/* banner relyted */
+.banner-content{
+    max-width: 861px;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.banner-tite{
+    font-weight: 700;
+    font-size: 4rem;
+    color: #131313;
+    margin-bottom: 34px;
+}
+.description{
+    font-size: 16px;
+    font-weight: 400;
+    color: #727272;
+    margin-bottom: 32px;
+}
+.banner-img{
+    width: 90%;
+    margin: 0 auto;
+    
+}
+.image{
+    display: flex;
+    justify-content: center;
+}
+
+/* main function */
+
+main{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+.tems{
+    justify-content: center;
+    margin-left: 25px;
+    align-items: center;
+}
+.img-container{
+    display: grid;
+    grid-template-columns: repeat(2 , 1fr);
+    gap: 24px;
+}
+main > section{
+    margin-top: 130px;
+}
+.fetuer-content{
+    margin-left: 73px;
+    max-width: 537px;
+}
+#quik{
+    color: #727272;
+    font-size: 45px;
+    font-weight: 600;
+}
+.our{
+    color: #131313;
+    font-weight: 700;
+    font-size: 45px;
+}
+.fu{
+    color: #FF900E;
+    font-weight: 700;
+    font-size: 45px;
+}
+.feture-descreption{
+    color: #727272;
+    font-size: 16px;
+    font-weight: 400;
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+/* fact card dessing */
+.fact-container{
+    display: grid;
+    grid-template-columns: repeat(4 , 1fr);
+    gap: 24px;
+    
+}
+.fact{
+    border: 1px solid #FF900E;
+    width: 240px;
+    height: 240px;
+    border-radius: 8px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+}
+.fact-num{
+    font-size: 2.8rem;
+    font-weight: 600;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    color: #424242;
+}
+.fact-name{
+    color: #727272;
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+.facts-title{
+    color: #131313;
+    font-size: 45px;
+    font-weight: 700;
+}
+.facts-des{
+    max-width: 540px;
+    color: #727272;
+    font-size: 16px;
+    font-weight: 400;
+}
+/* sponsor reledet work */
+.sponsor-inf{
+    max-width: 540px;
+    margin: 50px auto;
+    text-align: center;
+}
+.sponsor-title{
+    color: #131313;
+    font-size: 45px;
+    font-weight: 700;
+}
+.SP-P{
+    color: #727272;
+    font-size: 16px;
+    font-weight: 400;
+}
+.soponsor-company{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+}
+.soponsor-company{
+    filter: grayscale(100%);
+}
+/*       */
+.F-T{
+    color: #131313;
+    font-size: 45px;
+    font-weight: 700;
+}
+.grey{
+    font-size: 16px;
+    color: #727272;
+    font-weight: 400;
+}
+#Featurs-border{
+    border-left: 5px solid #FF900E;
+    padding-left: 20px;
+}
+.futer-card{
+    padding: 30px;
+    box-shadow: 0 4px 30px 0 #000000;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+#Badge{
+    padding: 45px 42px;
+    margin-left: -92px;
+    margin-top: -77px;
+}
+.year{
+    font-size: 65px;
+    font-weight: 600;
+    color: #FFFFFF;
+}
+.ses{
+    font-size: 25px;
+    font-weight: 500;
+    color: #FFFFFF;
+}
+.futre-content{
+    gap: 140px;
+}
+.el{
+    margin-bottom: 30px;
+}
+.futer-card .futer-title{
+    color: #131313;
+    font-size: 20px;
+    font-weight: 600;
+    
+}
+.architect img{
+    width: 100%;
+}
+
+
+/* responsib */
+@media screen and (max-width:576px){
+    .navber , .links , .tems{
+        flex-direction: column;
+    }
+    .img-container ,.fact-container ,.soponsor-company , .futre-content{
+        grid-template-columns: repeat(1 ,1fr);
+    }
+    .soponsor-company{
+        justify-items: center;
+        gap: 50px;
+    }
+    .fact-container{
+        justify-items: center;
+        gap: 24px;
+    }
+    .fetuer-content{
+        margin-left: 20px;
+    }
+    #badge{
+        margin-top: 20px;
+        margin-left: 20px;
+    }
+}
